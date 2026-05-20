@@ -1,0 +1,430 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Myroslav\\OneDrive\\Desktop\\\u041E\u041E\u041F\\CarSharing\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0C516E59-4B6E-43EC-B4DF-9FE8873BB6A0}|CarSharing.csproj|c:\\users\\myroslav\\onedrive\\desktop\\\u043E\u043E\u043F\\carsharing\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C516E59-4B6E-43EC-B4DF-9FE8873BB6A0}|CarSharing.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C516E59-4B6E-43EC-B4DF-9FE8873BB6A0}|CarSharing.csproj|c:\\users\\myroslav\\onedrive\\desktop\\\u043E\u043E\u043F\\carsharing\\adapter\\paymentadapter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C516E59-4B6E-43EC-B4DF-9FE8873BB6A0}|CarSharing.csproj|solutionrelative:adapter\\paymentadapter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C516E59-4B6E-43EC-B4DF-9FE8873BB6A0}|CarSharing.csproj|c:\\users\\myroslav\\onedrive\\desktop\\\u043E\u043E\u043F\\carsharing\\adapter\\iexternalpaymentapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C516E59-4B6E-43EC-B4DF-9FE8873BB6A0}|CarSharing.csproj|solutionrelative:adapter\\iexternalpaymentapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C516E59-4B6E-43EC-B4DF-9FE8873BB6A0}|CarSharing.csproj|c:\\users\\myroslav\\onedrive\\desktop\\\u043E\u043E\u043F\\carsharing\\adapter\\ipaymentprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C516E59-4B6E-43EC-B4DF-9FE8873BB6A0}|CarSharing.csproj|solutionrelative:adapter\\ipaymentprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C516E59-4B6E-43EC-B4DF-9FE8873BB6A0}|CarSharing.csproj|c:\\users\\myroslav\\onedrive\\desktop\\\u043E\u043E\u043F\\carsharing\\adapter\\externalpaymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C516E59-4B6E-43EC-B4DF-9FE8873BB6A0}|CarSharing.csproj|solutionrelative:adapter\\externalpaymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C516E59-4B6E-43EC-B4DF-9FE8873BB6A0}|CarSharing.csproj|c:\\users\\myroslav\\onedrive\\desktop\\\u043E\u043E\u043F\\carsharing\\composite\\carleaf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C516E59-4B6E-43EC-B4DF-9FE8873BB6A0}|CarSharing.csproj|solutionrelative:composite\\carleaf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C516E59-4B6E-43EC-B4DF-9FE8873BB6A0}|CarSharing.csproj|c:\\users\\myroslav\\onedrive\\desktop\\\u043E\u043E\u043F\\carsharing\\composite\\cargroup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C516E59-4B6E-43EC-B4DF-9FE8873BB6A0}|CarSharing.csproj|solutionrelative:composite\\cargroup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C516E59-4B6E-43EC-B4DF-9FE8873BB6A0}|CarSharing.csproj|c:\\users\\myroslav\\onedrive\\desktop\\\u043E\u043E\u043F\\carsharing\\factories\\premiumcarfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C516E59-4B6E-43EC-B4DF-9FE8873BB6A0}|CarSharing.csproj|solutionrelative:factories\\premiumcarfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C516E59-4B6E-43EC-B4DF-9FE8873BB6A0}|CarSharing.csproj|c:\\users\\myroslav\\onedrive\\desktop\\\u043E\u043E\u043F\\carsharing\\factories\\electriccarfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C516E59-4B6E-43EC-B4DF-9FE8873BB6A0}|CarSharing.csproj|solutionrelative:factories\\electriccarfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C516E59-4B6E-43EC-B4DF-9FE8873BB6A0}|CarSharing.csproj|c:\\users\\myroslav\\onedrive\\desktop\\\u043E\u043E\u043F\\carsharing\\factories\\economycarfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C516E59-4B6E-43EC-B4DF-9FE8873BB6A0}|CarSharing.csproj|solutionrelative:factories\\economycarfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C516E59-4B6E-43EC-B4DF-9FE8873BB6A0}|CarSharing.csproj|c:\\users\\myroslav\\onedrive\\desktop\\\u043E\u043E\u043F\\carsharing\\factories\\carfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C516E59-4B6E-43EC-B4DF-9FE8873BB6A0}|CarSharing.csproj|solutionrelative:factories\\carfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C516E59-4B6E-43EC-B4DF-9FE8873BB6A0}|CarSharing.csproj|c:\\users\\myroslav\\onedrive\\desktop\\\u043E\u043E\u043F\\carsharing\\observer\\notificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C516E59-4B6E-43EC-B4DF-9FE8873BB6A0}|CarSharing.csproj|solutionrelative:observer\\notificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C516E59-4B6E-43EC-B4DF-9FE8873BB6A0}|CarSharing.csproj|c:\\users\\myroslav\\onedrive\\desktop\\\u043E\u043E\u043F\\carsharing\\observer\\icarsubject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C516E59-4B6E-43EC-B4DF-9FE8873BB6A0}|CarSharing.csproj|solutionrelative:observer\\icarsubject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C516E59-4B6E-43EC-B4DF-9FE8873BB6A0}|CarSharing.csproj|c:\\users\\myroslav\\onedrive\\desktop\\\u043E\u043E\u043F\\carsharing\\observer\\icarobserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C516E59-4B6E-43EC-B4DF-9FE8873BB6A0}|CarSharing.csproj|solutionrelative:observer\\icarobserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C516E59-4B6E-43EC-B4DF-9FE8873BB6A0}|CarSharing.csproj|c:\\users\\myroslav\\onedrive\\desktop\\\u043E\u043E\u043F\\carsharing\\observer\\carsubject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C516E59-4B6E-43EC-B4DF-9FE8873BB6A0}|CarSharing.csproj|solutionrelative:observer\\carsubject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C516E59-4B6E-43EC-B4DF-9FE8873BB6A0}|CarSharing.csproj|c:\\users\\myroslav\\onedrive\\desktop\\\u043E\u043E\u043F\\carsharing\\payments\\cardpayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C516E59-4B6E-43EC-B4DF-9FE8873BB6A0}|CarSharing.csproj|solutionrelative:payments\\cardpayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C516E59-4B6E-43EC-B4DF-9FE8873BB6A0}|CarSharing.csproj|c:\\users\\myroslav\\onedrive\\desktop\\\u043E\u043E\u043F\\carsharing\\payments\\cashpayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C516E59-4B6E-43EC-B4DF-9FE8873BB6A0}|CarSharing.csproj|solutionrelative:payments\\cashpayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C516E59-4B6E-43EC-B4DF-9FE8873BB6A0}|CarSharing.csproj|c:\\users\\myroslav\\onedrive\\desktop\\\u043E\u043E\u043F\\carsharing\\payments\\onlinepayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C516E59-4B6E-43EC-B4DF-9FE8873BB6A0}|CarSharing.csproj|solutionrelative:payments\\onlinepayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C516E59-4B6E-43EC-B4DF-9FE8873BB6A0}|CarSharing.csproj|c:\\users\\myroslav\\onedrive\\desktop\\\u043E\u043E\u043F\\carsharing\\payments\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C516E59-4B6E-43EC-B4DF-9FE8873BB6A0}|CarSharing.csproj|solutionrelative:payments\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C516E59-4B6E-43EC-B4DF-9FE8873BB6A0}|CarSharing.csproj|c:\\users\\myroslav\\onedrive\\desktop\\\u043E\u043E\u043F\\carsharing\\services\\bookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C516E59-4B6E-43EC-B4DF-9FE8873BB6A0}|CarSharing.csproj|solutionrelative:services\\bookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C516E59-4B6E-43EC-B4DF-9FE8873BB6A0}|CarSharing.csproj|c:\\users\\myroslav\\onedrive\\desktop\\\u043E\u043E\u043F\\carsharing\\services\\bookingmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C516E59-4B6E-43EC-B4DF-9FE8873BB6A0}|CarSharing.csproj|solutionrelative:services\\bookingmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C516E59-4B6E-43EC-B4DF-9FE8873BB6A0}|CarSharing.csproj|c:\\users\\myroslav\\onedrive\\desktop\\\u043E\u043E\u043F\\carsharing\\strategies\\hourlypricingstrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C516E59-4B6E-43EC-B4DF-9FE8873BB6A0}|CarSharing.csproj|solutionrelative:strategies\\hourlypricingstrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C516E59-4B6E-43EC-B4DF-9FE8873BB6A0}|CarSharing.csproj|c:\\users\\myroslav\\onedrive\\desktop\\\u043E\u043E\u043F\\carsharing\\strategies\\ipricingstrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C516E59-4B6E-43EC-B4DF-9FE8873BB6A0}|CarSharing.csproj|solutionrelative:strategies\\ipricingstrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C516E59-4B6E-43EC-B4DF-9FE8873BB6A0}|CarSharing.csproj|c:\\users\\myroslav\\onedrive\\desktop\\\u043E\u043E\u043F\\carsharing\\strategies\\perkmpricingstrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C516E59-4B6E-43EC-B4DF-9FE8873BB6A0}|CarSharing.csproj|solutionrelative:strategies\\perkmpricingstrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C516E59-4B6E-43EC-B4DF-9FE8873BB6A0}|CarSharing.csproj|c:\\users\\myroslav\\onedrive\\desktop\\\u043E\u043E\u043F\\carsharing\\strategies\\mixedpricingstrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C516E59-4B6E-43EC-B4DF-9FE8873BB6A0}|CarSharing.csproj|solutionrelative:strategies\\mixedpricingstrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 26,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PaymentAdapter.cs",
+              "DocumentMoniker": "C:\\Users\\Myroslav\\OneDrive\\Desktop\\\u041E\u041E\u041F\\CarSharing\\Adapter\\PaymentAdapter.cs",
+              "RelativeDocumentMoniker": "Adapter\\PaymentAdapter.cs",
+              "ToolTip": "C:\\Users\\Myroslav\\OneDrive\\Desktop\\\u041E\u041E\u041F\\CarSharing\\Adapter\\PaymentAdapter.cs",
+              "RelativeToolTip": "Adapter\\PaymentAdapter.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAYwAcAAAAtAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T12:53:45.659Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IPaymentProcessor.cs",
+              "DocumentMoniker": "C:\\Users\\Myroslav\\OneDrive\\Desktop\\\u041E\u041E\u041F\\CarSharing\\Adapter\\IPaymentProcessor.cs",
+              "RelativeDocumentMoniker": "Adapter\\IPaymentProcessor.cs",
+              "ToolTip": "C:\\Users\\Myroslav\\OneDrive\\Desktop\\\u041E\u041E\u041F\\CarSharing\\Adapter\\IPaymentProcessor.cs",
+              "RelativeToolTip": "Adapter\\IPaymentProcessor.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAEAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T12:53:40.292Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IExternalPaymentApi.cs",
+              "DocumentMoniker": "C:\\Users\\Myroslav\\OneDrive\\Desktop\\\u041E\u041E\u041F\\CarSharing\\Adapter\\IExternalPaymentApi.cs",
+              "RelativeDocumentMoniker": "Adapter\\IExternalPaymentApi.cs",
+              "ToolTip": "C:\\Users\\Myroslav\\OneDrive\\Desktop\\\u041E\u041E\u041F\\CarSharing\\Adapter\\IExternalPaymentApi.cs",
+              "RelativeToolTip": "Adapter\\IExternalPaymentApi.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAIAAAAkAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T12:53:32.396Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ExternalPaymentService.cs",
+              "DocumentMoniker": "C:\\Users\\Myroslav\\OneDrive\\Desktop\\\u041E\u041E\u041F\\CarSharing\\Adapter\\ExternalPaymentService.cs",
+              "RelativeDocumentMoniker": "Adapter\\ExternalPaymentService.cs",
+              "ToolTip": "C:\\Users\\Myroslav\\OneDrive\\Desktop\\\u041E\u041E\u041F\\CarSharing\\Adapter\\ExternalPaymentService.cs",
+              "RelativeToolTip": "Adapter\\ExternalPaymentService.cs",
+              "ViewState": "AQIAAA0AAAAAAAAAAAAmwBAAAAAcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T12:53:13.91Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CarLeaf.cs",
+              "DocumentMoniker": "C:\\Users\\Myroslav\\OneDrive\\Desktop\\\u041E\u041E\u041F\\CarSharing\\Composite\\CarLeaf.cs",
+              "RelativeDocumentMoniker": "Composite\\CarLeaf.cs",
+              "ToolTip": "C:\\Users\\Myroslav\\OneDrive\\Desktop\\\u041E\u041E\u041F\\CarSharing\\Composite\\CarLeaf.cs",
+              "RelativeToolTip": "Composite\\CarLeaf.cs",
+              "ViewState": "AQIAAA4AAAAAAAAAAAAgwAMAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T12:53:01.77Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CarGroup.cs",
+              "DocumentMoniker": "C:\\Users\\Myroslav\\OneDrive\\Desktop\\\u041E\u041E\u041F\\CarSharing\\Composite\\CarGroup.cs",
+              "RelativeDocumentMoniker": "Composite\\CarGroup.cs",
+              "ToolTip": "C:\\Users\\Myroslav\\OneDrive\\Desktop\\\u041E\u041E\u041F\\CarSharing\\Composite\\CarGroup.cs",
+              "RelativeToolTip": "Composite\\CarGroup.cs",
+              "ViewState": "AQIAABIAAAAAAAAAAAAowAEAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T12:52:48.737Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PremiumCarFactory.cs",
+              "DocumentMoniker": "C:\\Users\\Myroslav\\OneDrive\\Desktop\\\u041E\u041E\u041F\\CarSharing\\Factories\\PremiumCarFactory.cs",
+              "RelativeDocumentMoniker": "Factories\\PremiumCarFactory.cs",
+              "ToolTip": "C:\\Users\\Myroslav\\OneDrive\\Desktop\\\u041E\u041E\u041F\\CarSharing\\Factories\\PremiumCarFactory.cs",
+              "RelativeToolTip": "Factories\\PremiumCarFactory.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T12:52:39.304Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ElectricCarFactory.cs",
+              "DocumentMoniker": "C:\\Users\\Myroslav\\OneDrive\\Desktop\\\u041E\u041E\u041F\\CarSharing\\Factories\\ElectricCarFactory.cs",
+              "RelativeDocumentMoniker": "Factories\\ElectricCarFactory.cs",
+              "ToolTip": "C:\\Users\\Myroslav\\OneDrive\\Desktop\\\u041E\u041E\u041F\\CarSharing\\Factories\\ElectricCarFactory.cs",
+              "RelativeToolTip": "Factories\\ElectricCarFactory.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T12:52:35.688Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "EconomyCarFactory.cs",
+              "DocumentMoniker": "C:\\Users\\Myroslav\\OneDrive\\Desktop\\\u041E\u041E\u041F\\CarSharing\\Factories\\EconomyCarFactory.cs",
+              "RelativeDocumentMoniker": "Factories\\EconomyCarFactory.cs",
+              "ToolTip": "C:\\Users\\Myroslav\\OneDrive\\Desktop\\\u041E\u041E\u041F\\CarSharing\\Factories\\EconomyCarFactory.cs",
+              "RelativeToolTip": "Factories\\EconomyCarFactory.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T12:52:31.601Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CarSubject.cs",
+              "DocumentMoniker": "C:\\Users\\Myroslav\\OneDrive\\Desktop\\\u041E\u041E\u041F\\CarSharing\\Observer\\CarSubject.cs",
+              "RelativeDocumentMoniker": "Observer\\CarSubject.cs",
+              "ToolTip": "C:\\Users\\Myroslav\\OneDrive\\Desktop\\\u041E\u041E\u041F\\CarSharing\\Observer\\CarSubject.cs",
+              "RelativeToolTip": "Observer\\CarSubject.cs",
+              "ViewState": "AQIAABMAAAAAAAAAAAA5wAgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T12:51:13.747Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "NotificationService.cs",
+              "DocumentMoniker": "C:\\Users\\Myroslav\\OneDrive\\Desktop\\\u041E\u041E\u041F\\CarSharing\\Observer\\NotificationService.cs",
+              "RelativeDocumentMoniker": "Observer\\NotificationService.cs",
+              "ToolTip": "C:\\Users\\Myroslav\\OneDrive\\Desktop\\\u041E\u041E\u041F\\CarSharing\\Observer\\NotificationService.cs",
+              "RelativeToolTip": "Observer\\NotificationService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABkAAAAcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T12:50:16.386Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ICarSubject.cs",
+              "DocumentMoniker": "C:\\Users\\Myroslav\\OneDrive\\Desktop\\\u041E\u041E\u041F\\CarSharing\\Observer\\ICarSubject.cs",
+              "RelativeDocumentMoniker": "Observer\\ICarSubject.cs",
+              "ToolTip": "C:\\Users\\Myroslav\\OneDrive\\Desktop\\\u041E\u041E\u041F\\CarSharing\\Observer\\ICarSubject.cs",
+              "RelativeToolTip": "Observer\\ICarSubject.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T12:50:12.875Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ICarObserver.cs",
+              "DocumentMoniker": "C:\\Users\\Myroslav\\OneDrive\\Desktop\\\u041E\u041E\u041F\\CarSharing\\Observer\\ICarObserver.cs",
+              "RelativeDocumentMoniker": "Observer\\ICarObserver.cs",
+              "ToolTip": "C:\\Users\\Myroslav\\OneDrive\\Desktop\\\u041E\u041E\u041F\\CarSharing\\Observer\\ICarObserver.cs",
+              "RelativeToolTip": "Observer\\ICarObserver.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T12:50:10.146Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CashPayment.cs",
+              "DocumentMoniker": "C:\\Users\\Myroslav\\OneDrive\\Desktop\\\u041E\u041E\u041F\\CarSharing\\Payments\\CashPayment.cs",
+              "RelativeDocumentMoniker": "Payments\\CashPayment.cs",
+              "ToolTip": "C:\\Users\\Myroslav\\OneDrive\\Desktop\\\u041E\u041E\u041F\\CarSharing\\Payments\\CashPayment.cs",
+              "RelativeToolTip": "Payments\\CashPayment.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T12:49:59.288Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "OnlinePayment.cs",
+              "DocumentMoniker": "C:\\Users\\Myroslav\\OneDrive\\Desktop\\\u041E\u041E\u041F\\CarSharing\\Payments\\OnlinePayment.cs",
+              "RelativeDocumentMoniker": "Payments\\OnlinePayment.cs",
+              "ToolTip": "C:\\Users\\Myroslav\\OneDrive\\Desktop\\\u041E\u041E\u041F\\CarSharing\\Payments\\OnlinePayment.cs",
+              "RelativeToolTip": "Payments\\OnlinePayment.cs",
+              "ViewState": "AQIAAAQAAAAAAAAAAAAzwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T12:49:50.053Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Payment.cs",
+              "DocumentMoniker": "C:\\Users\\Myroslav\\OneDrive\\Desktop\\\u041E\u041E\u041F\\CarSharing\\Payments\\Payment.cs",
+              "RelativeDocumentMoniker": "Payments\\Payment.cs",
+              "ToolTip": "C:\\Users\\Myroslav\\OneDrive\\Desktop\\\u041E\u041E\u041F\\CarSharing\\Payments\\Payment.cs",
+              "RelativeToolTip": "Payments\\Payment.cs",
+              "ViewState": "AQIAAAIAAAAAAAAAAAAxwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T12:49:42.835Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CardPayment.cs",
+              "DocumentMoniker": "C:\\Users\\Myroslav\\OneDrive\\Desktop\\\u041E\u041E\u041F\\CarSharing\\Payments\\CardPayment.cs",
+              "RelativeDocumentMoniker": "Payments\\CardPayment.cs",
+              "ToolTip": "C:\\Users\\Myroslav\\OneDrive\\Desktop\\\u041E\u041E\u041F\\CarSharing\\Payments\\CardPayment.cs",
+              "RelativeToolTip": "Payments\\CardPayment.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T12:49:35.556Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "BookingService.cs",
+              "DocumentMoniker": "C:\\Users\\Myroslav\\OneDrive\\Desktop\\\u041E\u041E\u041F\\CarSharing\\Services\\BookingService.cs",
+              "RelativeDocumentMoniker": "Services\\BookingService.cs",
+              "ToolTip": "C:\\Users\\Myroslav\\OneDrive\\Desktop\\\u041E\u041E\u041F\\CarSharing\\Services\\BookingService.cs",
+              "RelativeToolTip": "Services\\BookingService.cs",
+              "ViewState": "AQIAADgAAAAAAAAAAAAawCEAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T12:48:44.944Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "BookingManager.cs",
+              "DocumentMoniker": "C:\\Users\\Myroslav\\OneDrive\\Desktop\\\u041E\u041E\u041F\\CarSharing\\Services\\BookingManager.cs",
+              "RelativeDocumentMoniker": "Services\\BookingManager.cs",
+              "ToolTip": "C:\\Users\\Myroslav\\OneDrive\\Desktop\\\u041E\u041E\u041F\\CarSharing\\Services\\BookingManager.cs",
+              "RelativeToolTip": "Services\\BookingManager.cs",
+              "ViewState": "AQIAAAsAAAAAAAAAAAAAwA8AAAAlAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T12:47:16.353Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "PerKmPricingStrategy.cs",
+              "DocumentMoniker": "C:\\Users\\Myroslav\\OneDrive\\Desktop\\\u041E\u041E\u041F\\CarSharing\\Strategies\\PerKmPricingStrategy.cs",
+              "RelativeDocumentMoniker": "Strategies\\PerKmPricingStrategy.cs",
+              "ToolTip": "C:\\Users\\Myroslav\\OneDrive\\Desktop\\\u041E\u041E\u041F\\CarSharing\\Strategies\\PerKmPricingStrategy.cs",
+              "RelativeToolTip": "Strategies\\PerKmPricingStrategy.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T12:46:54.728Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "MixedPricingStrategy.cs",
+              "DocumentMoniker": "C:\\Users\\Myroslav\\OneDrive\\Desktop\\\u041E\u041E\u041F\\CarSharing\\Strategies\\MixedPricingStrategy.cs",
+              "RelativeDocumentMoniker": "Strategies\\MixedPricingStrategy.cs",
+              "ToolTip": "C:\\Users\\Myroslav\\OneDrive\\Desktop\\\u041E\u041E\u041F\\CarSharing\\Strategies\\MixedPricingStrategy.cs",
+              "RelativeToolTip": "Strategies\\MixedPricingStrategy.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T12:46:43.232Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IPricingStrategy.cs",
+              "DocumentMoniker": "C:\\Users\\Myroslav\\OneDrive\\Desktop\\\u041E\u041E\u041F\\CarSharing\\Strategies\\IPricingStrategy.cs",
+              "RelativeDocumentMoniker": "Strategies\\IPricingStrategy.cs",
+              "ToolTip": "C:\\Users\\Myroslav\\OneDrive\\Desktop\\\u041E\u041E\u041F\\CarSharing\\Strategies\\IPricingStrategy.cs",
+              "RelativeToolTip": "Strategies\\IPricingStrategy.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T12:46:29.185Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "HourlyPricingStrategy.cs",
+              "DocumentMoniker": "C:\\Users\\Myroslav\\OneDrive\\Desktop\\\u041E\u041E\u041F\\CarSharing\\Strategies\\HourlyPricingStrategy.cs",
+              "RelativeDocumentMoniker": "Strategies\\HourlyPricingStrategy.cs",
+              "ToolTip": "C:\\Users\\Myroslav\\OneDrive\\Desktop\\\u041E\u041E\u041F\\CarSharing\\Strategies\\HourlyPricingStrategy.cs",
+              "RelativeToolTip": "Strategies\\HourlyPricingStrategy.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAA2AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T11:14:16.825Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CarFactory.cs",
+              "DocumentMoniker": "C:\\Users\\Myroslav\\OneDrive\\Desktop\\\u041E\u041E\u041F\\CarSharing\\Factories\\CarFactory.cs",
+              "RelativeDocumentMoniker": "Factories\\CarFactory.cs",
+              "ToolTip": "C:\\Users\\Myroslav\\OneDrive\\Desktop\\\u041E\u041E\u041F\\CarSharing\\Factories\\CarFactory.cs",
+              "RelativeToolTip": "Factories\\CarFactory.cs",
+              "ViewState": "AQIAAAEAAAAAAAAAAAAQwAsAAAAXAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T11:10:22.14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Myroslav\\OneDrive\\Desktop\\\u041E\u041E\u041F\\CarSharing\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Myroslav\\OneDrive\\Desktop\\\u041E\u041E\u041F\\CarSharing\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAAA8AAAAyAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T11:06:34.521Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
